@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>words-counter</title>
+</head>
+<body>
+    <h1>JS-DOM => WORDS COUNTER</h1>
+    <textarea id="type" placeholder="Enter your text here"></textarea>
+    <button onclick ="wordscounter()">count words</button>
+    <p id ="result"></p>
+    <script>
+        function wordscounter(){
+            let text = document.getElementById("type").value;
+            let count = 0;
+            for(words of text){
+                count ++;
+            }
+
+            document.getElementById("result").innerHTML = "total words in your text are " +  count ;
+        }
+    </script>
+
+    
+</body>
+</html>
